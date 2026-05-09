@@ -58,4 +58,4 @@ Join our community of developers creating universal apps.
 
 
 Demo of the sign-in screen created in this project:
-![Demo of the sign-in screen created in this project](./Demo/Screenshot%202026-05-09%20153205.png)
+![Demo of the sign-in screen created in this project](./Demo/demo.png)
