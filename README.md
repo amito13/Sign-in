@@ -54,3 +54,8 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+
+Demo of the sign-in screen created in this project:
+![Demo of the sign-in screen created in this project](./Demo/Screenshot%202026-05-09%20153205.png)
